@@ -51,7 +51,7 @@ Then open http://localhost:5173.
 | `pnpm test`         | Run the test suite once                        |
 | `pnpm test:watch`   | Run tests in watch mode                        |
 
-CI (`.github/workflows/ci.yml`) runs install, lint, format check, typecheck, tests and build on every push to `main` and every pull request.
+There is no hosted CI: run lint, format check, typecheck, tests and build locally before a merge.
 
 ## Folder structure
 
